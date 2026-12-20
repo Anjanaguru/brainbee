@@ -4,55 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brain Facts study guide</title>
-<meta name="claude:search" content="A study guide for the Brain Facts primer on the brain and nervous system. It maps all 18 chapters, summarises the key facts of chapters 1 to 5, and has a multiple-choice self-quiz with instant feedback and a running score. Styled like a labelled anatomy plate with a side view of the brain's lobes. Also known as a Brain Bee prep sheet or neuroscience flashcard quiz.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Complete study notes for chapters 1 to 5 of the Brain Facts primer on the brain and nervous system: brain basics, senses, movement, memory and emotion, thinking and language. Section-by-section notes with tables, labelled diagrams and exam traps, plus a 74-question self-quiz with scoring and a deck of flip flashcards. Styled like a labelled anatomy plate. Also known as a Brain Bee prep guide or neuroscience revision sheet.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#4a5263,#a3abbb);--line:light-dark(#d9dde5,#2a303b);--car:light-dark(#c1121f,#ff5a66);--pru:light-dark(#0b4f8a,#6fb3f0);--card:light-dark(#f4f6f9,#171b22);
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#4a5263,#a3abbb);--line:light-dark(#d9dde5,#2a303b);--car:light-dark(#c1121f,#ff6b75);--pru:light-dark(#0b4f8a,#7dbbf3);--card:light-dark(#f3f5f8,#171b22);
 --fr:light-dark(#b9d3ec,#1d4466);--pa:light-dark(#f4c6ca,#6a2229);--oc:light-dark(#7fa9d3,#123153);--te:light-dark(#e58e96,#8b2a33);--cb:light-dark(#e9ecf1,#3a414e);--bs:light-dark(#cdd3dc,#2b313b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;overflow-x:clip}
 .band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:700}
-h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 14px}
-h3{font-size:19px;margin:22px 0 6px}
-p{max-width:68ch}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 6px}
+h3{font-size:21px;line-height:1.25;margin:30px 0 8px;color:var(--pru)}
+h4{font-size:17px;margin:18px 0 4px}
+p,li{max-width:72ch}
 a{color:var(--pru)}
-.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.hero svg{width:100%;height:auto;display:block}
-.lede{color:var(--mute);font-size:17px}
-.note{font-size:14px;color:var(--mute);border-left:3px solid var(--car);padding-left:12px;margin-top:18px}
-.nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-block:1px solid var(--line);background:var(--card)}
-.nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px;background:var(--bg)}
+.sub{color:var(--mute);margin:0 0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+svg{width:100%;height:auto;display:block}
+.lede{font-size:17.5px}
+.nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);border-block:1px solid var(--line);background:var(--card)}
+.nav a{flex:none;text-decoration:none;color:var(--ink);padding:9px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px;background:var(--bg)}
 .nav a:hover,.nav a:focus-visible{border-color:var(--pru);outline:none}
-.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border-top:1px solid var(--line)}
-.map div{padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
-.map b{display:block;font-size:16px}
-.map span{font-size:14px;color:var(--mute)}
-.map i{font-style:normal;color:var(--car);font-weight:600;margin-right:6px}
-.map .on b{color:var(--pru)}
-.ch{border-top:2px solid var(--ink)}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
-ul.facts{padding-left:18px;margin:0}
-ul.facts li{margin-bottom:7px}
-ul.facts b{color:var(--pru)}
-.q{background:var(--card);border-radius:10px;padding:16px;margin-bottom:14px}
-.q p{margin:0 0 10px;font-weight:600}
-.q button{display:block;width:100%;text-align:left;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;min-height:44px;cursor:pointer}
-.q button:hover:not(:disabled){border-color:var(--pru)}
-.q button:focus-visible{outline:2px solid var(--pru);outline-offset:2px}
+.ch{border-top:3px solid var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.big{font-size:clamp(30px,4vw,44px);font-weight:700;color:var(--car);line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:18px 0}
+.stats span{display:block;font-size:14.5px;color:var(--mute);margin-top:4px}
+ul,ol{padding-left:20px}
+li{margin-bottom:6px}
+b.k{color:var(--pru)}
+.trap{border-left:4px solid var(--car);background:color-mix(in srgb,var(--car) 7%,var(--bg));padding:12px 16px;margin:18px 0;border-radius:0 8px 8px 0}
+.trap strong{color:var(--car)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:12px 0 6px;font-size:15.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+td:first-child{font-weight:600}
+.steps{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
+.steps li{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:15px}
+.steps li+li::before{content:"→";margin:0 8px 0 -2px;color:var(--car);font-weight:700}
+.bars{margin:12px 0}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.bar div{background:var(--card);border-radius:4px;height:28px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--pru);border-radius:4px;opacity:.85}
+.bar em{position:absolute;left:8px;top:3px;font-style:normal;font-size:14px;color:var(--ink);font-weight:600}
+.terms{columns:2 280px;column-gap:32px;font-size:15.5px}
+.terms p{break-inside:avoid;margin:0 0 9px}
+.q{background:var(--card);border-radius:10px;padding:16px;margin-bottom:12px}
+.q p{margin:0 0 8px;font-weight:600}
+.q button,.btn{display:block;width:100%;text-align:left;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;min-height:44px;cursor:pointer}
+.q button:hover:not(:disabled),.btn:hover{border-color:var(--pru)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--pru);outline-offset:2px}
 .q button:disabled{cursor:default}
 .q button.ok{border-color:var(--pru);background:color-mix(in srgb,var(--pru) 14%,var(--bg));font-weight:600}
 .q button.no{border-color:var(--car);background:color-mix(in srgb,var(--car) 12%,var(--bg));text-decoration:line-through}
 .why{font-size:15px;color:var(--mute);margin-top:10px}
-.score{position:sticky;bottom:0;background:var(--ink);color:var(--bg);padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px;align-items:start}
+.qgrid .q{margin:0}
+.fc{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:720px}
+.card{min-height:230px;border:2px solid var(--ink);border-radius:14px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;background:var(--bg);font:inherit;color:var(--ink)}
+.card .front{font-size:clamp(24px,3.4vw,34px);font-weight:700;line-height:1.15}
+.card .back{font-size:18px;max-width:52ch}
+.card small{display:block;margin-top:14px;color:var(--mute);font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl button,.ctl select{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.ctl .pri{background:var(--pru);color:var(--bg);border-color:var(--pru)}
+.score{position:sticky;bottom:0;z-index:5;background:var(--ink);color:var(--bg);padding:10px max(5vw,16px);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
 .score button{font:inherit;font-size:15px;background:transparent;color:var(--bg);border:1px solid currentColor;border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
-.pg{font-size:13px;color:var(--mute);font-weight:400}
-@media(max-width:800px){.hero,.cols{grid-template-columns:minmax(0,1fr)}}
+.pg{font-size:14px;color:var(--mute);font-weight:400}
+.fig{background:var(--card);border-radius:12px;padding:14px}
+.fig figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+figure{margin:16px 0}
+@media(max-width:820px){.hero,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
+@media print{.nav,.score,#flash,#quizzes{display:none}.ch{break-before:page}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
@@ -67,9 +96,7 @@ ul.facts b{color:var(--pru)}
       <path d="M322,30 L480,30 L452,215 L380,214 L258,232 Z" fill="var(--pa)"/>
       <path d="M480,30 L640,30 L640,340 L420,302 L452,215 Z" fill="var(--oc)"/>
       <path d="M140,266 L380,214 L452,215 L420,302 L380,350 L140,350 Z" fill="var(--te)"/>
-      <g fill="none" stroke="var(--ink)" stroke-opacity=".28" stroke-width="1.3">
-        <path d="M170,140 C200,120 230,150 260,120"/><path d="M150,200 C190,180 210,210 250,185"/><path d="M380,90 C400,120 430,100 450,130"/><path d="M250,280 C290,265 330,290 370,268"/><path d="M230,305 C280,300 320,315 360,300"/><path d="M360,150 C390,165 410,150 440,175"/>
-      </g>
+      <g fill="none" stroke="var(--ink)" stroke-opacity=".28" stroke-width="1.3"><path d="M170,140 C200,120 230,150 260,120"/><path d="M150,200 C190,180 210,210 250,185"/><path d="M380,90 C400,120 430,100 450,130"/><path d="M250,280 C290,265 330,290 370,268"/><path d="M230,305 C280,300 320,315 360,300"/><path d="M360,150 C390,165 410,150 440,175"/></g>
     </g>
     <use href="#cp" fill="none" stroke="var(--ink)" stroke-width="2"/>
     <g fill="none" stroke="var(--ink)" stroke-width="2.2"><path d="M322,46 C312,110 290,170 262,230"/><path d="M168,266 C240,250 310,232 382,214"/></g>
@@ -82,9 +109,9 @@ ul.facts b{color:var(--pru)}
       <line x1="385" y1="390" x2="270" y2="420"/><circle cx="385" cy="390" r="3.5"/>
       <line x1="300" y1="80" x2="230" y2="16"/><circle cx="300" cy="80" r="3"/>
     </g>
-    <g font-family="Literata,Georgia,serif" font-size="17" fill="var(--ink)">
+    <g font-family="inherit" font-size="17" fill="var(--ink)">
       <text x="8" y="56" font-weight="700">Frontal lobe</text><text x="8" y="76" font-size="13.5" fill="var(--mute)">planning, movement, speech</text>
-      <text x="380" y="16" font-weight="700" text-anchor="start">Parietal lobe</text>
+      <text x="380" y="16" font-weight="700">Parietal lobe</text>
       <text x="530" y="104" font-weight="700">Occipital</text><text x="530" y="122" font-size="13.5" fill="var(--mute)">vision</text>
       <text x="20" y="384" font-weight="700">Temporal lobe</text><text x="20" y="402" font-size="13.5" fill="var(--mute)">hearing, memory</text>
       <text x="540" y="380" font-weight="700">Cerebellum</text>
@@ -93,168 +120,653 @@ ul.facts b{color:var(--pru)}
     </g>
   </svg>
   <div>
-    <h1>Brain Facts, chapter by chapter</h1>
-    <p class="lede">A study companion to <em>Brain Facts</em> (8th edition, Society for Neuroscience, 2018), the book the Brain Bee draws its questions from. The map below covers all 18 chapters. Chapters 1 to 5 have key facts and a self-quiz; tap an answer to check it.</p>
-    <p class="note">First version, built around a guess that you are preparing for a local or regional Brain Bee. Page numbers are the book's own.</p>
+    <h1>Brain Facts, chapters 1 to 5</h1>
+    <p class="lede">Complete study notes for the foundation chapters of <em>Brain Facts</em> (8th edition, Society for Neuroscience, 2018): the brain's parts and cells, the senses, movement, memory and emotion, and thinking and language.</p>
+    <p>Each chapter follows the book's own sections, with tables for the facts that get compared, the sequences drawn as steps, and the classic mix-ups flagged as exam traps. At the end are 74 practice questions and 78 flashcards. Page numbers are the book's.</p>
   </div>
 </div></section>
 
-<nav class="nav" aria-label="Sections"><a href="#map">Chapter map</a><a href="#ch1">1 Brain basics</a><a href="#ch2">2 Senses</a><a href="#ch3">3 Movement</a><a href="#ch4">4 Memory and emotion</a><a href="#ch5">5 Thinking and language</a></nav>
+<nav class="nav" aria-label="Sections"><a href="#intro">Introduction</a><a href="#ch1">1 Brain basics</a><a href="#ch2">2 Senses</a><a href="#ch3">3 Movement</a><a href="#ch4">4 Memory and emotion</a><a href="#ch5">5 Thinking and language</a><a href="#quizzes">Practice questions</a><a href="#flash">Flashcards</a></nav>
 
-<section class="band" id="map"><div class="wrap">
-  <h2>The book in 18 chapters</h2>
-  <p>Chapters 1 to 5 are the foundation: anatomy, cells, senses, movement, memory and language. Most later chapters apply those ideas to development, disease and research.</p>
-  <div class="map" id="mapgrid"></div>
+<!-- INTRO -->
+<section class="band" id="intro"><div class="wrap">
+  <h2>Introduction and core concepts <span class="pg">pages 4 to 9</span></h2>
+  <p class="sub">The numbers the book opens with, and the ideas every later chapter builds on.</p>
+  <div class="stats">
+    <div><div class="big">86 billion</div><span>neurons in a human brain, and we use all of them, not a small fraction</span></div>
+    <div><div class="big">~10,000</div><span>different types of neurons</span></div>
+    <div><div class="big">25 watts</div><span>power the brain runs on, about an LED bulb</span></div>
+    <div><div class="big">1 in 4</div><span>people worldwide will face a neurological or psychiatric condition</span></div>
+    <div><div class="big">$1.5 trillion</div><span>yearly cost of these conditions to the U.S. economy (estimate)</span></div>
+  </div>
+  <div class="cols">
+    <div>
+      <h4>How neurons communicate</h4>
+      <p>Neurons use electrical signals (<b class="k">action potentials</b>) inside the cell and chemical messengers across the gap between cells, the <b class="k">synapse</b>. With repeated use a synapse grows stronger, which is how the brain learns.</p>
+      <h4>How experience shapes the brain</h4>
+      <p>The brain constantly changes, which is called <b class="k">plasticity</b>. Development produces extra neurons; the brain then keeps only the connections it needs (<b class="k">synaptic pruning</b>). Exercise, physical and mental, keeps neurons healthy.</p>
+    </div>
+    <div>
+      <h4>Research milestones the book names</h4>
+      <ul>
+        <li>2017 Brain Prize: the brain's learning and reward system.</li>
+        <li>2017 Nobel Prize in Physiology or Medicine: how circadian rhythms (the body clock) work.</li>
+        <li>2018 Brain Prize: mechanisms of neurodegenerative disease such as Alzheimer's and Parkinson's.</li>
+        <li>1950s–60s: L-dopa for Parkinson's. 1990s: SSRIs such as Prozac for depression.</li>
+      </ul>
+      <p>The book is built around SfN's <b class="k">eight Core Concepts</b>, the ideas everyone should know about the brain and nervous system.</p>
+    </div>
+  </div>
 </div></section>
 
-<div id="chapters"></div>
+<!-- CH1 -->
+<section class="band ch" id="ch1"><div class="wrap">
+  <h2>1. Brain basics <span class="pg">pages 10 to 17</span></h2>
+  <p class="sub">Anatomy, networks, brain waves, neurons and glia, synapses, neurotransmitters and genes. The densest chapter and the one most questions lean on.</p>
 
-<div class="score" role="status"><span id="sc">0 of 0 answered</span><button id="reset" type="button">Start the quiz again</button></div>
+  <h3>Major brain landmarks</h3>
+  <p>The <b class="k">cerebrum</b> is the largest part of the brain, split into left and right <b class="k">hemispheres</b>. They are joined by nerve fiber bundles, the largest being the <b class="k">corpus callosum</b>. Its folded surface, the <b class="k">cerebral cortex</b>, gains area from its folds, which leaves room for more neurons. The deepest grooves divide each hemisphere into lobes.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Region</th><th>Where</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>Frontal lobe</td><td>Front, above the eyes</td><td>Voluntary movement, speech, memory and emotion, planning and problem-solving, personality</td></tr>
+      <tr><td>Parietal lobe</td><td>Top, behind the frontal lobe</td><td>Integrates sensory signals from the skin, processes taste, some visual processing</td></tr>
+      <tr><td>Occipital lobe</td><td>Back</td><td>Vision: colours, shapes, complex visual understanding</td></tr>
+      <tr><td>Temporal lobe</td><td>Sides, at and below eye level</td><td>Hearing, some visual processing; holds the hippocampus and amygdala</td></tr>
+      <tr><td>Hippocampus</td><td>Inside the temporal lobe</td><td>Encodes new memories</td></tr>
+      <tr><td>Amygdala</td><td>Inside the temporal lobe</td><td>Integrates memory and emotion</td></tr>
+      <tr><td>Thalamus</td><td>Deep, center</td><td>Integrates sensory information and relays it onward</td></tr>
+      <tr><td>Hypothalamus</td><td>Below the thalamus</td><td>Sends hormonal signals to the body through the pituitary gland</td></tr>
+      <tr><td>Midbrain</td><td>Beneath the thalamus</td><td>Eye movements (blinking, focusing), reflexes to sounds (startle), fine motor control</td></tr>
+      <tr><td>Basal ganglia</td><td>Parts of midbrain and forebrain</td><td>Regulate complex body movements</td></tr>
+      <tr><td>Cerebellum</td><td>Under the occipital lobe</td><td>Coordinates voluntary movement, motor learning, spatial and temporal perception</td></tr>
+      <tr><td>Pons</td><td>Hindbrain, below cerebellum</td><td>Breathing and posture</td></tr>
+      <tr><td>Medulla</td><td>Hindbrain, joins spinal cord</td><td>Swallowing, heart rate, breathing</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cols">
+    <div>
+      <h4>Three big divisions</h4>
+      <ul>
+        <li><b class="k">Forebrain</b>: cerebral cortex plus the limbic structures (hippocampus, amygdala, thalamus, hypothalamus).</li>
+        <li><b class="k">Midbrain</b>: eye movements, sound reflexes, part of the basal ganglia.</li>
+        <li><b class="k">Hindbrain</b>: cerebellum, pons, medulla; also glucose regulation and sleep.</li>
+      </ul>
+      <p>The <b class="k">brainstem</b> = midbrain + pons + medulla. The <b class="k">limbic system</b> regulates emotion and motivation.</p>
+    </div>
+    <div class="trap"><strong>Exam trap.</strong> The cerebellum is only the <em>second</em>-largest part by volume, yet it holds <em>over half</em> of the brain's neurons. Cerebellar damage shows as a jerky gait or missing the finger-to-nose test.</div>
+  </div>
+
+  <h3>Brain evolution</h3>
+  <p>Our brain evolved from a simple tube. Early vertebrates likely had brains like the lancelet <em>Amphioxus</em>: a wide spot in the hollow nerve cord. The front end grew three bulges, the <b class="k">forebrain, midbrain and hindbrain</b>. The smell-sensing region became the <b class="k">olfactory bulbs</b>; the cerebellum appeared in the hindbrain for escape movements and body orientation (useful for swimming fish). The forebrain later ballooned into the cerebral hemispheres, and in mammals the cortex packed neurons into layers and folds.</p>
+
+  <h3>Neural networks</h3>
+  <p>Bundles of long fibers are <b class="k">nerve tracts</b>: the corpus callosum joins the hemispheres; the smaller <b class="k">anterior commissure</b> joins the two temporal lobes. A set of tracts linking a series of regions is a <b class="k">neural network</b>.</p>
+  <h4>Example: watching a movie</h4>
+  <ol class="steps"><li>Photoreceptors in retina</li><li>Optic nerve</li><li>Optic tract</li><li>Thalamus</li><li>Primary visual cortex (occipital)</li><li>Temporal lobe: what is it? Parietal lobe: where is it?</li></ol>
+  <p>Signals sent back from cortex to thalamus form a <b class="k">thalamocortical loop</b>; its rhythmic activity is what an <b class="k">EEG</b> records as brain waves. <b class="k">Reflex loops</b> act through the spinal cord or subcortical regions and never reach the cortex. Basal ganglia loops excite or inhibit movements; brainstem–cerebellum loops time them; hippocampal loops judge whether a situation is familiar or new.</p>
+
+  <h3>Brain waves</h3>
+  <div class="cols">
+    <div class="bars" aria-label="Brain wave frequency ranges, 0 to 30 Hz">
+      <div class="bar"><span>Delta &lt;3.5 Hz</span><div><i style="left:0;width:11.7%"></i><em style="left:14%">deep sleep</em></div></div>
+      <div class="bar"><span>Theta 4–7 Hz</span><div><i style="left:13.3%;width:10%"></i><em style="left:26%">sleep</em></div></div>
+      <div class="bar"><span>Alpha 8–13 Hz</span><div><i style="left:26.7%;width:16.7%"></i><em style="left:46%">relaxed, eyes closed</em></div></div>
+      <div class="bar"><span>Beta 14–30 Hz</span><div><i style="left:46.7%;width:53.3%"></i><em style="left:3%">focused</em></div></div>
+      <p class="pg">Bars span 0 to 30 Hz. 1 Hz = 1 cycle per second.</p>
+    </div>
+    <div>
+      <ul>
+        <li><b class="k">Alpha</b>: mainly parietal and occipital lobes, relaxed with eyes closed.</li>
+        <li><b class="k">Beta</b>: frontal and parietal regions, processing input or concentrating.</li>
+        <li><b class="k">Theta</b> and <b class="k">delta</b> are typical of sleep; delta in deep sleep.</li>
+        <li>Alpha and delta are higher amplitude (20–200 μV) than beta and theta (5–10 μV).</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Neural circuits</h3>
+  <p>The cortex is stacked in <b class="k">layers</b> like bookcase shelves, with circuits in <b class="k">columns</b>; each column likely does one specific task, but neighbours influence it. About <b class="k">80% of neurons are excitatory</b> (push neighbours toward firing) and <b class="k">20% inhibitory</b>. The most common excitatory cortical cell is the <b class="k">pyramidal cell</b>, with dendrites at its apex and base. Inhibitory neurons are usually local and loop back. An excitatory–inhibitory imbalance may underlie <b class="k">epilepsy</b>. Circuit designs include <b class="k">feed-forward inhibition</b> (one column quiets its neighbours) and <b class="k">feedback inhibition</b>; both are recurrent networks.</p>
+
+  <h3>Neurons and glia</h3>
+  <figure class="fig">
+    <svg viewBox="0 0 720 200" role="img" aria-label="A neuron: dendrites, cell body with nucleus, axon with myelin, axon terminals at a synapse">
+      <g stroke="var(--ink)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M110,100 L50,50 M70,68 L40,80 M110,100 L45,150 M65,132 L30,120 M110,100 L60,100 M100,90 L80,30 M95,112 L85,175"/><path d="M150,100 L600,100"/><path d="M600,100 L650,60 M600,100 L655,100 M600,100 L650,140"/></g>
+      <circle cx="125" cy="100" r="34" fill="var(--pa)" stroke="var(--ink)" stroke-width="2.5"/><circle cx="125" cy="100" r="12" fill="var(--car)"/>
+      <g fill="var(--fr)" stroke="var(--ink)" stroke-width="2"><rect x="200" y="88" width="70" height="24" rx="12"/><rect x="290" y="88" width="70" height="24" rx="12"/><rect x="380" y="88" width="70" height="24" rx="12"/><rect x="470" y="88" width="70" height="24" rx="12"/></g>
+      <g fill="var(--car)"><circle cx="652" cy="58" r="7"/><circle cx="658" cy="100" r="7"/><circle cx="652" cy="142" r="7"/></g>
+      <path d="M690,40 C675,80 675,120 690,160" stroke="var(--pru)" stroke-width="4" fill="none"/>
+      <g font-size="15" fill="var(--ink)" font-family="inherit"><text x="8" y="24">Dendrites (receive)</text><text x="95" y="160">Cell body (soma)</text><text x="112" y="62" font-size="13" fill="var(--mute)">nucleus</text><text x="300" y="76">Myelin around the axon</text><text x="300" y="140">Axon carries the action potential →</text><text x="580" y="190">Axon terminals</text><text x="600" y="24" fill="var(--pru)">Next cell</text></g>
+    </svg>
+    <figcaption>Signals flow from dendrites through the cell body and down the axon to the terminals, which release neurotransmitters across the synapse.</figcaption>
+  </figure>
+  <p>Every neuron has a <b class="k">cell body (soma)</b> with the nucleus, <b class="k">dendrites</b> that collect signals, and an <b class="k">axon</b> ending in terminals. Axons range from a fraction of a centimeter to more than a meter.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Glial cell</th><th>Job</th></tr></thead>
+    <tbody>
+      <tr><td>Astrocytes</td><td>Regulate ions around neurons, supply nutrients, help form new connections, mop up excess neurotransmitter</td></tr>
+      <tr><td>Microglia</td><td>The brain's immune cells; act as phagocytes against infection and damage; also shape connections</td></tr>
+      <tr><td>Ependymal cells</td><td>Make cerebrospinal fluid, which cushions the brain</td></tr>
+      <tr><td>Oligodendrocytes</td><td>Wrap axons in fatty myelin, speeding signals</td></tr>
+    </tbody>
+  </table></div>
+  <div class="trap"><strong>Exam trap.</strong> The old claim that glia outnumber neurons 10 to 1 is out of date. In parts of the human and primate brain the ratio is closer to 1:1, and it varies by region.</div>
+
+  <h3>Ion channels and action potentials</h3>
+  <ol class="steps"><li>Resting neuron at about −70 mV (inside negative)</li><li>Inputs depolarize (less negative) or hyperpolarize (more negative)</li><li>Sum reaches threshold</li><li>Voltage-sensitive channels open</li><li>Action potential runs down the axon</li></ol>
+  <p>Ions cross the membrane only through <b class="k">ion channels</b>, protein tunnels that act like gates.</p>
+
+  <h3>Synapses and neurotransmission</h3>
+  <ol class="steps"><li>Action potential reaches terminal</li><li>Calcium channels open, Ca²⁺ flows in</li><li>Vesicles fuse and release neurotransmitter</li><li>Transmitter crosses the synaptic cleft</li><li>Binds receptors at the postsynaptic density</li><li>Ion channels open</li><li>Transmitter broken down or taken back (reuptake)</li></ol>
+  <p>A synapse = axon end + neighbouring dendrite + the <b class="k">synaptic cleft</b> between them, confirmed by electron microscopy only in the <b class="k">1950s</b>. Small transmitters such as dopamine and acetylcholine are made in the terminal; peptide transmitters are made in the cell body, packaged by the <b class="k">Golgi apparatus</b> and carried by <b class="k">kinesins</b> along <b class="k">microtubules</b>. Each transmitter fits its receptor like a key in a lock.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Receptor type</th><th>How it works</th><th>Speed</th></tr></thead>
+    <tbody>
+      <tr><td>Ionotropic</td><td>Transmitter binds the ion channel itself, which changes shape and opens</td><td>Fast</td></tr>
+      <tr><td>Metabotropic</td><td>Receptor and channel are separate proteins linked by a chain of biochemical steps</td><td>Slower, triggers events inside the cell</td></tr>
+    </tbody>
+  </table></div>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Transmitter</th><th>Role</th><th>Receptors</th></tr></thead>
+    <tbody>
+      <tr><td>Glutamate</td><td>Most common excitatory transmitter; used at about half of excitatory synapses</td><td>AMPA (fast, brief) and NMDA (slower, responds to bursts); their interplay matters for learning and memory</td></tr>
+      <tr><td>GABA</td><td>Most important inhibitory transmitter</td><td>Ionotropic (lets chloride in) and metabotropic (lets potassium out); both push the membrane down</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Receptors, molecular signalling and genes</h3>
+  <ul>
+    <li>Neurons also respond to <b class="k">hormones</b>, <b class="k">neuromodulators</b> such as endocannabinoids (suppress transmitter release) and <b class="k">prostaglandins</b> (raise pain sensitivity).</li>
+    <li>Surface receptors start a <b class="k">signal transduction pathway</b>. Steroid hormones like <b class="k">estradiol</b> and <b class="k">cortisol</b> cross the membrane and bind receptors inside; the complex becomes a <b class="k">transcription factor</b> that changes gene activity.</li>
+    <li>All cells hold the same DNA; differences come from <b class="k">gene expression</b>. Open chromatin means active genes; tightly packed means silent. These changes are reversible.</li>
+    <li>Gene variants are <b class="k">alleles</b>. <b class="k">Tay-Sachs disease</b>: mutations in the gene for part of <b class="k">beta-hexosaminidase A</b> let fats build up and poison neurons.</li>
+  </ul>
+</div></section>
+
+<!-- CH2 -->
+<section class="band ch" id="ch2"><div class="wrap">
+  <h2>2. Senses and perception <span class="pg">pages 18 to 25</span></h2>
+  <p class="sub">The world has no images or sounds, only energy and molecules. Sense organs turn them into electrical signals, a process called <b class="k">transduction</b>.</p>
+
+  <h3>Vision</h3>
+  <p>Vision takes about <b class="k">30% of the cortex</b>, more than any other sense, and is the best studied. Light-to-signal research comes mostly from fruit flies and mice; higher visual processing from monkeys and cats.</p>
+  <ol class="steps"><li>Cornea (does the initial focusing)</li><li>Pupil, sized by the iris</li><li>Lens (thickens or flattens to focus)</li><li>Retina, image reversed and upside-down</li></ol>
+  <h4>The three-layered retina</h4>
+  <p>Three neuron types: <b class="k">photoreceptors</b>, <b class="k">interneurons</b>, <b class="k">ganglion cells</b>. Surprisingly, the photoreceptors sit in the outermost layer, so light passes through the other layers first. Ganglion cell axons bundle into the <b class="k">optic nerve</b>.</p>
+  <div class="stats">
+    <div><div class="big">125 million</div><span>photoreceptors in each eye</span></div>
+    <div><div class="big">95%</div><span>of them are rods, very sensitive, for dim light</span></div>
+    <div><div class="big">3</div><span>cone types (red, green, blue) for detail and colour</span></div>
+  </div>
+  <ul>
+    <li><b class="k">Fovea</b>: center of the retina, cones most dense, <b class="k">only red and green cones</b>, finest detail.</li>
+    <li><b class="k">Macula</b>: surrounds the fovea, needed for reading and driving. <b class="k">Macular degeneration</b> is a leading cause of blindness over age 55 in developed countries.</li>
+    <li>In the macula one ganglion cell gets input from one or a few cones; at the edges many photoreceptors converge on one ganglion cell, so peripheral vision is less detailed. The patch of space feeding one ganglion cell is its <b class="k">receptive field</b>.</li>
+    <li><b class="k">Center-surround antagonism</b>: light on the center excites, light on the ring around it inhibits. It boosts contrast.</li>
+    <li>The optic nerve's exit has no photoreceptors, making a <b class="k">blind spot</b> that the brain fills in from the other eye.</li>
+  </ul>
+  <h4>Pathway to the cortex</h4>
+  <ol class="steps"><li>Optic nerves</li><li>Optic chiasm (fibers partly cross)</li><li>Lateral geniculate nucleus (thalamus)</li><li>Primary visual cortex (occipital)</li></ol>
+  <p>The primary visual cortex is a sheet no larger than a half-dollar. Its middle layer keeps the retina's map; layers above and below respond to bars, edges and angles. Higher areas respond to specific objects and faces.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Stream</th><th>Goes to</th><th>Handles</th></tr></thead>
+    <tbody>
+      <tr><td>Ventral, "what"</td><td>Temporal lobe</td><td>Shape and colour, recognizing the object (your neighbour's dog)</td></tr>
+      <tr><td>Dorsal, "where"</td><td>Parietal lobe</td><td>Space, motion and timing for an action plan, without conscious thought</td></tr>
+    </tbody>
+  </table></div>
+  <p><b class="k">Binocular vision</b> gives depth because each eye sees from a slightly different angle. Thanks to the chiasm, the left visual field ends up in the right hemisphere and vice versa; touch and movement are crossed the same way. <b class="k">Strabismus</b> (crossed eyes) costs depth perception; children start favouring one eye and lose vision in the other. It is now corrected well before age 4, since after about <b class="k">age 8</b> the loss is permanent. Gene therapy has helped some people with macular degeneration see better.</p>
+
+  <h3>Hearing</h3>
+  <ol class="steps"><li>Pinna</li><li>Ear canal</li><li>Eardrum (tympanic membrane)</li><li>Malleus (hammer)</li><li>Incus (anvil)</li><li>Stapes (stirrup)</li><li>Oval window</li><li>Cochlea fluid</li><li>Hair cells</li><li>Auditory nerve</li><li>Brainstem</li><li>Thalamus</li><li>Auditory cortex (temporal)</li></ol>
+  <ul>
+    <li>The <b class="k">basilar membrane</b> spirals through the cochlea and is tuned by place: <b class="k">high pitches near the oval window</b>, low pitches toward the center.</li>
+    <li>When it moves, <b class="k">stereocilia</b> on hair cells bend against the <b class="k">tectorial membrane</b>, opening channels so ions rush in.</li>
+    <li>Several thousand hair cells line the membrane, each tuned to a narrow frequency range. This frequency map holds all the way to the primary auditory cortex.</li>
+    <li>The brainstem and thalamus compare both ears to locate a sound.</li>
+    <li>Speech is mainly left hemisphere. Damage to <b class="k">Wernicke's area</b> leaves hearing intact but words not understood.</li>
+    <li>Loss of hair cells causes most hearing loss, and <b class="k">hair cells do not regrow</b>.</li>
+  </ul>
+
+  <h3>Taste and smell</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th></th><th>Taste (gustation)</th><th>Smell (olfaction)</th></tr></thead>
+    <tbody>
+      <tr><td>Receptors</td><td>5,000–10,000 taste buds, 50–100 cells each; start losing them around age 50</td><td>About 1,000 olfactory cell types, high in the nasal cavity</td></tr>
+      <tr><td>Range</td><td>At least five qualities: sweet, sour, salty, bitter, umami</td><td>About 20 times as many smells as receptor types, via combination patterns</td></tr>
+      <tr><td>Route</td><td>Facial, glossopharyngeal and vagus nerves → brainstem → thalamus → gustatory cortex (frontal lobe) and insula</td><td>Olfactory bulbs → primary olfactory cortex (front of temporal lobe), <b>skipping the thalamus</b></td></tr>
+      <tr><td>Renewal</td><td>Taste cells regenerate</td><td>The only sensory neurons replaced throughout life; the bulbs make new neurons</td></tr>
+    </tbody>
+  </table></div>
+  <div class="trap"><strong>Exam trap.</strong> There is no "tongue map": all tastes are detected all over the tongue. Flavor is taste plus smell, which is why food is bland with a cold, and sugar tastes sweeter with strawberry smell than with peanut butter smell. Odors can be identified about 110 milliseconds after a sniff.</div>
+
+  <h3>Touch and pain</h3>
+  <p>The <b class="k">somatosensory system</b> covers light touch, pressure, vibration, temperature, texture, itch and pain. Skin is the main touch organ. Signals go skin → spinal cord → thalamus → <b class="k">somatosensory cortex</b>, where the body is laid out as a <b class="k">topographic map</b> curling over the brain like headphones. Lips and fingertips take up far more cortex than the back.</p>
+  <p><b class="k">Two-point discrimination</b> is the smallest gap at which two touches feel separate. It is lowest (best) on fingers and lips; on the back points must be several centimeters apart.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Fiber</th><th>Build</th><th>Carries</th></tr></thead>
+    <tbody>
+      <tr><td>A-beta</td><td>Thick, myelinated, fast</td><td>Touch</td></tr>
+      <tr><td>A-delta</td><td>Small, myelinated</td><td>Immediate, sharp, easy-to-locate pain (a pinprick)</td></tr>
+      <tr><td>C fibers</td><td>Thin, unmyelinated, slow</td><td>Dull, diffuse, hard-to-locate pain and itch</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Pain is both sensory and emotional. <b class="k">Nociceptors</b> respond to strong thermal, mechanical or chemical stimuli, and to <b class="k">capsaicin</b> in hot peppers. Some respond only to itch chemicals such as <b class="k">histamine</b>.</li>
+    <li>Injury releases an inflammatory "soup". <b class="k">Prostaglandins</b> sharpen pain and cause <b class="k">allodynia</b>, where soft touch hurts (sunburn).</li>
+    <li><b class="k">Neuropathic pain</b> comes from a malfunctioning nervous system, not injury; example: <b class="k">diabetic neuropathy</b>.</li>
+    <li>Pain control: cortex → <b class="k">periaqueductal gray</b> (brainstem) → descending pathways and <b class="k">endorphins</b>, the body's own opioids. Adrenaline in stress also blunts pain.</li>
+    <li>Meditation, hypnosis, massage, cognitive behavioral therapy and controlled cannabis target pain's emotional side; cannabis quiets mainly limbic pain areas.</li>
+  </ul>
+</div></section>
+
+<!-- CH3 -->
+<section class="band ch" id="ch3"><div class="wrap">
+  <h2>3. Movement <span class="pg">pages 26 to 31</span></h2>
+  <p class="sub">The brain and spinal cord coordinate hundreds of muscles, from reflexes that never reach the brain to skills the cerebellum refines over years.</p>
+
+  <h3>Muscles and motor units</h3>
+  <div class="cols">
+    <div>
+      <ul>
+        <li>The <b class="k">central nervous system</b> is the brain and spinal cord; the <b class="k">peripheral nervous system</b> is nerves plus small clusters of gray matter called <b class="k">ganglia</b>.</li>
+        <li><b class="k">Skeletal muscles</b> span joints. <b class="k">Flexors</b> bend a joint (biceps); <b class="k">extensors</b> straighten it (triceps).</li>
+        <li><b class="k">Agonists</b> start a movement, <b class="k">antagonists</b> oppose or stop it. Both firing at once is <b class="k">co-contraction</b>, used to stabilize, as in isometric exercise.</li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li>Each muscle fiber is controlled by one <b class="k">alpha motor neuron</b>; one motor neuron controls a few to 100 or more fibers.</li>
+        <li><b class="k">Motor unit</b> = one alpha motor neuron + all its fibers.</li>
+        <li>Motor neurons meet muscle at the <b class="k">neuromuscular junction</b>; some are the longest cells in the body, running down the leg.</li>
+        <li>Motor neurons die in <b class="k">ALS</b>, taking away movement.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Involuntary movements: reflexes</h3>
+  <p>Reflexes are fast, automatic and run by spinal circuits, without the brain.</p>
+  <h4>Knee jerk, a stretch (myotatic) reflex</h4>
+  <ol class="steps"><li>Hammer taps tendon below knee</li><li>Extensor stretches slightly</li><li>Muscle spindles sense it</li><li>Sensory neurons fire into spinal cord</li><li>Alpha motor neurons contract the extensor</li><li>Inhibitory interneurons relax the flexor</li></ol>
+  <p>Relaxing the opposing muscle is <b class="k">reciprocal inhibition</b>.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Reflex or sensor</th><th>What happens</th></tr></thead>
+    <tbody>
+      <tr><td>Flexion withdrawal</td><td>Pain receptors in the foot lift the leg off a sharp object</td></tr>
+      <tr><td>Crossed extension</td><td>The other leg's extensors fire so you keep your balance</td></tr>
+      <tr><td>Muscle spindles</td><td>Sense changes in muscle length and stretch</td></tr>
+      <tr><td>Gamma motor neurons</td><td>Keep the spindles taut, so the brain can set their sensitivity</td></tr>
+      <tr><td>Golgi tendon organs</td><td>Where muscle meets tendon; sense force or tension for precision</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Voluntary and complex movements</h3>
+  <ul>
+    <li><b class="k">Central pattern generators</b> in spinal cord and brainstem make rhythms like walking, swimming and breathing. They are studied as a way to restore walking after paralysis.</li>
+    <li>The <b class="k">motor cortex</b> directly drives spinal alpha motor neurons; some of its neurons control one body part's muscles, others move a whole limb to a point in space.</li>
+  </ul>
+  <h3>Regions that modulate movement</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Region</th><th>Role</th><th>When it fails</th></tr></thead>
+    <tbody>
+      <tr><td>Basal ganglia</td><td>Two pathways: one helps the chosen motor program, one suppresses competing actions</td><td><b>Parkinson's</b>: dopamine neurons of the <b>substantia nigra</b> die; tremor, rigidity, akinesia (inability to move). <b>Huntington's</b>: loss of inhibitory basal ganglia neurons; uncontrolled jerking</td></tr>
+      <tr><td>Cerebellum</td><td>Times and integrates muscle action, motor learning, adapting (a box lighter than expected), recalibrating as the body changes</td><td>Poor coordination, balance problems, speech difficulty. Long-term alcohol abuse is a common cause of cerebellar degeneration</td></tr>
+      <tr><td>Thalamus</td><td>Works with basal ganglia to monitor and adjust performance</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <div class="trap"><strong>Exam trap.</strong> Parkinson's is too little movement from lost dopamine; Huntington's is too much movement from lost inhibition. Both are basal ganglia problems.</div>
+</div></section>
+
+<!-- CH4 -->
+<section class="band ch" id="ch4"><div class="wrap">
+  <h2>4. Learning, memory and emotions <span class="pg">pages 32 to 37</span></h2>
+  <p class="sub">Different memories live in different brain systems, and synapses physically change when we learn.</p>
+
+  <h3>Patient H.M.</h3>
+  <p><b class="k">Henry Molaison</b> had severe seizures after a childhood head injury. Surgery removed parts of his <b class="k">medial temporal lobes</b>, including most of both <b class="k">hippocampi</b>. The seizures eased but he was left with permanent amnesia: old memories stayed, but he could form <b class="k">no new conscious memories</b>. His intellect and personality were intact, and he still learned motor skills such as <b class="k">mirror tracing</b> without remembering practicing. Studied for 50 years, he died in 2008 aged 82. He showed that memory types live in separate brain regions.</p>
+
+  <h3>Types of memory</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Memory</th><th>What it is</th><th>Brain areas</th><th>H.M.?</th></tr></thead>
+    <tbody>
+      <tr><td>Declarative, semantic</td><td>Facts and concepts (capitals, word meanings)</td><td>Cortex well beyond the hippocampus</td><td>Couldn't form new</td></tr>
+      <tr><td>Declarative, episodic</td><td>Personal experiences; emotion attached by the amygdala</td><td>Hippocampus, parahippocampal region (the "what")</td><td>Couldn't form new</td></tr>
+      <tr><td>Working memory</td><td>Short-term holding (a phone number), decays in seconds</td><td>Prefrontal cortex, the "brain's executive"</td><td>Kept</td></tr>
+      <tr><td>Spatial</td><td>Mental maps</td><td>Place cells (hippocampus), grid cells (entorhinal cortex)</td><td></td></tr>
+      <tr><td>Nondeclarative (implicit, procedural)</td><td>Skills done without thinking (riding a bike)</td><td>Basal ganglia ("habit center"), prefrontal cortex, cerebellum</td><td>Kept</td></tr>
+      <tr><td>Emotional</td><td>Learned emotional responses to stimuli; a type of nondeclarative memory</td><td>Amygdala</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p>Long-term memory seems unlimited; short-term memory holds little for a short time. The prevailing view: declarative memories are encoded in the hippocampus, then moved to the <b class="k">frontal lobes</b> for long-term storage, so the hippocampus matters less for older memories.</p>
+
+  <h3>Storing memories in synapses</h3>
+  <ul>
+    <li><b class="k">Synaptic plasticity</b>: synapses change in number and shape, transmitter released, and receptor count.</li>
+    <li>The sea slug <b class="k"><em>Aplysia californica</em></b> was the first model because its nerve cells are few and easy to see.</li>
+    <li>Genes for <b class="k">NMDA receptors</b> and <b class="k">CREB</b> (cAMP-response element binding protein) are key for long-term memory.</li>
+  </ul>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th></th><th>LTP, long-term potentiation</th><th>LTD, long-term depression</th></tr></thead>
+    <tbody>
+      <tr><td>Effect</td><td>Strengthens a synapse, long-lasting</td><td>Weakens a synapse</td></tr>
+      <tr><td>Calcium rise</td><td>Large</td><td>Smaller</td></tr>
+      <tr><td>Enzymes</td><td>Kinases</td><td>Phosphatases</td></tr>
+      <tr><td>Where studied</td><td>Especially the hippocampus</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <h4>The LTP cascade</h4>
+  <ol class="steps"><li>Glutamate binds NMDA (lets in calcium) and AMPA (lets in sodium)</li><li>Calcium rises</li><li>cAMP activated</li><li>Enzymes add receptors</li><li>Repetition activates CREB</li><li>Genes switch on, proteins made</li><li>Neurotrophins grow and stabilize the synapse</li></ol>
+  <p>Calcium also acts as a <b class="k">second messenger</b>. Future uses could include erasing harmful memories in <b class="k">PTSD</b>.</p>
+
+  <h3>Emotions</h3>
+  <p>In the 1970s <b class="k">Paul Ekman</b> named six basic emotions: <b class="k">anger, fear, surprise, disgust, joy, sadness</b>. Their number and universality are still disputed.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Structure</th><th>Role in emotion</th></tr></thead>
+    <tbody>
+      <tr><td>Amygdala</td><td>Almond-shaped (Greek for almond); fight-or-flight, fear, friend versus foe, social rewards, <b>classical conditioning</b>. Stimulating parts can trigger rage; removing parts makes animals docile</td></tr>
+      <tr><td>Insula (insular cortex)</td><td>Disgust; feeling and anticipating pain; links internal states to subjective feelings</td></tr>
+      <tr><td>Periaqueductal gray</td><td>In the midbrain; pain, stress, defensive and reproductive behavior, maternal attachment, anxiety; rich in receptors for morphine and oxycodone</td></tr>
+      <tr><td>Lateral prefrontal cortex</td><td>Self-regulation; matures slowly, which may explain teen risk-taking. Older adults may also take more risks as PFC function declines</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Motivation: dopamine and reward</h3>
+  <ul>
+    <li>Few neurons make <b class="k">dopamine</b>, but they affect movement, mood, reward, addiction, stress and memory.</li>
+    <li>The <b class="k">mesolimbic "reward" pathway</b> runs from the midbrain's <b class="k">ventral tegmental area (VTA)</b> to the <b class="k">nucleus accumbens</b>.</li>
+    <li>Dopamine tracks <b class="k">expectation</b>: more reward than predicted raises dopamine, less lowers it, and an exactly predicted reward leaves it unchanged.</li>
+    <li>"Go-getters" show more dopamine signalling in the striatum and prefrontal cortex (Vanderbilt study).</li>
+    <li>The <b class="k">lateral habenula</b> encodes punishment by inhibiting dopamine; its dysfunction is linked to inappropriate aggression.</li>
+    <li><b class="k">Oxytocin</b>, linked to love, is studied in <b class="k">prairie voles</b>, which mate for life; more oxytocin receptors made females form partner preferences faster.</li>
+  </ul>
+</div></section>
+
+<!-- CH5 -->
+<section class="band ch" id="ch5"><div class="wrap">
+  <h2>5. Thinking, planning and language <span class="pg">pages 38 to 43</span></h2>
+  <p class="sub">How the brain builds meaning, produces and understands language, and makes decisions.</p>
+
+  <h3>Constructing representations</h3>
+  <p>Short-term memory is limited, so the brain builds simple <b class="k">representations</b> and relies on <b class="k">semantic memory</b> to recognize a dog of any breed or a bike from one wheel. Imaging shows areas tuned to categories such as animals, faces, tools and words. <b class="k">Concept cells</b> in the temporal lobe fire for one particular person and link into assemblies (needle, thread, sewing, button).</p>
+  <p><b class="k">Patient D.B.O.</b>, 72, had several strokes. He could name only 1 of 20 objects by sight and mistook a microwave for a sink, yet named things easily by touch or sound. Visual input could no longer reach the anterior temporal regions where meaning is processed.</p>
+
+  <h3>Regional specialization</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Area</th><th>Location</th><th>Responds to</th></tr></thead>
+    <tbody>
+      <tr><td>Fusiform face area (FFA)</td><td>Underside of temporal lobe</td><td>Faces; damage on both sides causes <b>prosopagnosia</b> (face blindness)</td></tr>
+      <tr><td>Parahippocampal place area</td><td>Near the FFA</td><td>Places, buildings, scenes</td></tr>
+      <tr><td>Visual word form area (VWFA)</td><td>Fusiform gyrus</td><td>Written letters and words, consistent across languages</td></tr>
+      <tr><td>Number areas</td><td>Parietal cortex, with input from occipitotemporal cortex</td><td>Numbers and their meaning</td></tr>
+      <tr><td>Semantic system</td><td>Posterior parietal, temporal, prefrontal</td><td>Words more than other sounds, natural speech most; much larger in humans than other primates</td></tr>
+    </tbody>
+  </table></div>
+  <p>Failure to recognize is <b class="k">agnosia</b>. Related words (month, week) activate the same areas. Single words activate the left hemisphere more, but words in a story activate both sides.</p>
+
+  <h3>Language processing</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Disorder</th><th>Damage</th><th>Speech</th><th>Understanding</th><th>Case</th></tr></thead>
+    <tbody>
+      <tr><td>Broca's (non-fluent) aphasia</td><td>Left frontal lobe</td><td>Slow, halting, effortful, simple structure</td><td>Mostly intact, weak on complex sentences</td><td>Louis Victor Leborgne, "Patient Tan", studied by Pierre Paul Broca in 19th-century Paris</td></tr>
+      <tr><td>Wernicke's (fluent) aphasia</td><td>Left temporal lobe</td><td>Normal tone and speed but wrong and made-up words</td><td>Poor</td><td>Patient S.A., 59, described by Carl Wernicke</td></tr>
+      <tr><td>Pure word deafness</td><td>Superior temporal lobes, both hemispheres</td><td>Can hear tone, emotion, gender of speaker</td><td>Cannot link word sounds to meaning; reading is fine</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Recognizing speech sounds uses <b class="k">both temporal lobes</b>; producing complex speech depends strongly on the <b class="k">left hemisphere</b>.</li>
+    <li>Reading and writing add visual areas (letter shapes) and motor areas (the hand).</li>
+    <li><b class="k">FOXP2</b> codes a protein that switches other genes on and off. Rare mutations disrupt the mouth and jaw sequences of speech, and spoken and written language. It is highly expressed in the <b class="k">dorsal striatum</b> (basal ganglia). FOXP2 mutations also disrupt <b class="k">songbird</b> learning, which, like babies' speech, has a critical period and needs auditory feedback. It may help explain why humans speak and chimpanzees do not.</li>
+    <li>Newer findings: middle and inferior temporal lobe access word meaning; the anterior temporal lobe may handle sentences; a left posterior temporal sensory-motor circuit links hearing and producing speech.</li>
+  </ul>
+
+  <h3>Executive function</h3>
+  <p>The <b class="k">prefrontal cortex (PFC)</b>, just behind the forehead, acts like a company CEO and is one of the last regions to mature. Executive function blends three core skills:</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Skill</th><th>Meaning</th><th>Classic test</th></tr></thead>
+    <tbody>
+      <tr><td>Inhibition</td><td>Suppressing an inappropriate action</td><td><b>Lucia's hand game</b>: make a fist when shown a finger and vice versa; hard at 3, much easier at 4. Toddlers delaying a treat</td></tr>
+      <tr><td>Working memory</td><td>Holding and using information briefly; needs PFC and parietal lobe</td><td>Remembering a phone number without writing it</td></tr>
+      <tr><td>Shifting (mental flexibility)</td><td>Changing behaviour when rules change</td><td><b>Card sorting task</b>: switch from sorting by suit to number; people with PFC damage stick to the first rule</td></tr>
+    </tbody>
+  </table></div>
+  <p>Executive activity actually <b class="k">decreases</b> as children mature, because the circuits grow more efficient. Complex task switching reaches adult levels by mid-adolescence.</p>
+
+  <h3>Decision-making and social neuroscience</h3>
+  <ul>
+    <li>Decisions can be logical (bus versus subway) or <b class="k">affective</b> (accepting a cigarette to fit in).</li>
+    <li>The <b class="k">lateral PFC</b> overrides emotional impulses, through links to the amygdala and nucleus accumbens. It is more active when people wait for a bigger reward, and matures only in the <b class="k">late 20s</b>.</li>
+    <li>The <b class="k">orbitofrontal cortex</b>, just behind the eyes, handles reward and punishment decisions; linked to addiction and social behaviour.</li>
+    <li><b class="k">Mentalizing</b> is making sense of your own and others' thoughts; it underlies empathy and <b class="k">theory of mind</b>. It involves the <b class="k">medial PFC</b>.</li>
+    <li>The <b class="k">temporoparietal junction (TPJ)</b> focuses on others, not the self, and responds to deceptive actions.</li>
+    <li><b class="k">Mirror neurons</b> were found in the 1990s in the motor cortex of rhesus macaques: they fire when doing an action and when watching it. Their role in empathy and theory of mind is now <b class="k">disputed</b>.</li>
+  </ul>
+</div></section>
+
+<!-- QUIZ -->
+<section class="band ch" id="quizzes"><div class="wrap">
+  <h2>Practice questions</h2>
+  <p class="sub">Tap an answer to check it. Each answer gives the reason and the book page. Your score is at the bottom of the screen.</p>
+  <div class="ctl" style="margin-bottom:18px"><label for="qf">Show</label><select id="qf"><option value="all">All chapters</option><option value="0">1 Brain basics</option><option value="1">2 Senses</option><option value="2">3 Movement</option><option value="3">4 Memory and emotion</option><option value="4">5 Thinking and language</option><option value="wrong">Only ones I got wrong</option></select></div>
+  <div class="qgrid" id="qlist"></div>
+</div></section>
+
+<!-- FLASH -->
+<section class="band ch" id="flash"><div class="wrap">
+  <h2>Flashcards</h2>
+  <p class="sub">Tap the card to flip it. Use the arrow keys or the buttons to move.</p>
+  <div class="fc">
+    <div class="ctl"><label for="ff">Deck</label><select id="ff"><option value="all">All chapters</option><option value="0">1 Brain basics</option><option value="1">2 Senses</option><option value="2">3 Movement</option><option value="3">4 Memory and emotion</option><option value="4">5 Thinking and language</option></select><button type="button" id="fshuf">Shuffle</button></div>
+    <button type="button" class="card" id="card" aria-live="polite"></button>
+    <div class="ctl"><button type="button" id="fprev">Previous</button><button type="button" class="pri" id="fnext">Next</button><span id="fpos" class="pg"></span></div>
+  </div>
+</div></section>
+
+<div class="score" role="status"><span id="sc">0 answered</span><button id="reset" type="button">Clear my answers</button></div>
 
 <script>
 {
-const MAP=[
-["Brain basics",10,"Lobes and landmarks, brain waves, neurons and glia, synapses, glutamate and GABA, gene expression",1],
-["Senses and perception",18,"Vision, hearing, taste and smell, touch, pain and itch",1],
-["Movement",26,"Muscles and motor units, reflexes, central pattern generators, basal ganglia, cerebellum",1],
-["Learning, memory and emotions",32,"Patient H.M., memory types, LTP and LTD, emotion circuits, dopamine and reward",1],
-["Thinking, planning and language",38,"Concept cells, agnosia, aphasias, FOXP2, executive function, social brain",1],
-["The developing brain",44,"Neural tube, neuron birth and migration, synapse formation, the first years",0],
-["Infant, child and adolescent brain",49,"How experience shapes the brain into adolescence",0],
-["Adult and aging brain",53,"Adult plasticity, how the brain changes with age, healthy aging",0],
-["Brain states",59,"Sleep and REM, arousal, attention, the default mode network",0],
-["The body in balance",66,"Circadian rhythms, hormones and homeostasis, stress",0],
-["Childhood disorders",71,"Autism, ADHD, Down syndrome, dyslexia, epilepsy",0],
-["Psychiatric disorders",76,"Anxiety and PTSD, mood disorders, schizophrenia and other disorders of cognition",0],
-["Addiction",81,"Opioids, nicotine, alcohol, marijuana, stimulants, club drugs",0],
-["Injury and illness",88,"Brain tumors, trauma, neuroAIDS, multiple sclerosis, chronic pain, stroke",0],
-["Neurodegenerative diseases",96,"Alzheimer's, Parkinson's, ALS, Huntington's",0],
-["Kinds of research",105,"Tools for anatomy, physiology, genetics, behavior, biochemistry and human studies",0],
-["Solving human problems",112,"Brain-machine interfaces, deep brain stimulation, cell and gene therapies",0],
-["Neuroscience in society",118,"Neurolaw, neuroeconomics, ethics",0]];
+const Q=[
+// ch1
+[0,"Which bundle of fibers is the largest connection between the two hemispheres?",["Anterior commissure","Corpus callosum","Optic chiasm","Optic tract"],1,"The corpus callosum; the smaller anterior commissure links the temporal lobes. (p.10, 12)"],
+[0,"Which part of the brain holds over half of all its neurons?",["Cerebral cortex","Thalamus","Cerebellum","Medulla"],2,"The cerebellum is only second largest by volume. (p.11)"],
+[0,"The brainstem consists of:",["Thalamus, pons and medulla","Midbrain, pons and medulla","Cerebellum, pons and medulla","Hypothalamus, midbrain and pons"],1,"Midbrain, pons and medulla. (p.11)"],
+[0,"Which region controls swallowing, heart rate and breathing?",["Pons","Medulla","Hypothalamus","Occipital lobe"],1,"The medulla; the pons influences breathing and posture. (p.11)"],
+[0,"The hypothalamus signals the rest of the body mainly through:",["The corpus callosum","The pituitary gland","The optic nerve","Spinal reflexes"],1,"It sends hormonal signals via the pituitary. (p.10)"],
+[0,"A relaxed person with closed eyes mainly produces:",["Alpha waves, 8–13 Hz","Beta waves, 14–30 Hz","Theta waves, 4–7 Hz","Delta waves, under 3.5 Hz"],0,"Alpha waves, mainly from parietal and occipital lobes. (p.13)"],
+[0,"Delta waves are typical of:",["Concentrating on a task","Deep sleep","Relaxed wakefulness","Seizures only"],1,"Delta, the slowest, occurs in deep sleep. (p.13)"],
+[0,"Roughly what share of brain neurons are excitatory?",["20%","50%","80%","95%"],2,"About 80% excitatory, 20% inhibitory. (p.14)"],
+[0,"The most common excitatory neuron in much of the cortex is the:",["Purkinje cell","Pyramidal cell","Ganglion cell","Motor neuron"],1,"Named for its cone-shaped cell body. (p.14)"],
+[0,"Which glial cells make cerebrospinal fluid?",["Astrocytes","Microglia","Ependymal cells","Oligodendrocytes"],2,"Ependymal cells; oligodendrocytes make myelin. (p.15)"],
+[0,"The brain's main immune cells are:",["Microglia","Astrocytes","Oligodendrocytes","Pyramidal cells"],0,"Microglia act mainly as phagocytes. (p.15)"],
+[0,"A resting neuron's membrane potential is about:",["+70 mV","0 mV","−70 mV","−200 mV"],2,"About −70 mV, negative inside. (p.15)"],
+[0,"Which ion's entry into the axon terminal triggers transmitter release?",["Sodium","Chloride","Calcium","Potassium"],2,"Calcium makes vesicles fuse with the membrane. (p.15)"],
+[0,"In an ionotropic receptor, the neurotransmitter:",["Binds directly to the ion channel","Acts through a long biochemical cascade","Enters the nucleus","Is made inside the receptor"],0,"That makes ionotropic receptors fast. (p.16)"],
+[0,"Ionotropic GABA receptors let which ion into the cell?",["Sodium","Calcium","Chloride","Potassium"],2,"Chloride in; metabotropic GABA receptors let potassium out. (p.16)"],
+[0,"Tay-Sachs disease is caused by mutations affecting:",["Dopamine synthesis","Beta-hexosaminidase A","Myelin","The NMDA receptor"],1,"Fats build up and become toxic to neurons. (p.17)"],
+// ch2
+[1,"About what share of the cortex is devoted to vision?",["10%","30%","50%","70%"],1,"About 30%, more than any other sense. (p.18)"],
+[1,"Converting one form of energy into another in a sense organ is called:",["Transmission","Transduction","Translation","Reuptake"],1,"Transduction. (p.18, 19)"],
+[1,"What share of photoreceptors are rods?",["50%","75%","95%","30%"],2,"About 95%. (p.19)"],
+[1,"Which cones are in the fovea?",["Red, green and blue","Only blue","Only red and green","None"],2,"Only red and green cones. (p.19)"],
+[1,"Which part of the eye does the initial focusing?",["Lens","Cornea","Iris","Retina"],1,"The rigid cornea; the lens fine-tunes. (p.18)"],
+[1,"Why is peripheral vision less detailed?",["No cones exist there","Many photoreceptors converge on each ganglion cell","The optic nerve exits there","Rods are colour blind"],1,"Convergence of inputs at the margins. (p.19)"],
+[1,"Visual information relays through which thalamic nucleus?",["Medial geniculate","Lateral geniculate","Suprachiasmatic","Red nucleus"],1,"Lateral geniculate nucleus. (p.20)"],
+[1,"The dorsal 'where' stream heads to the:",["Temporal lobe","Parietal lobe","Frontal lobe","Cerebellum"],1,"Dorsal = parietal; ventral = temporal. (p.20)"],
+[1,"Untreated strabismus becomes permanent vision loss after about age:",["2","4","8","16"],2,"About 8; surgery now happens before 4. (p.21)"],
+[1,"Which bone pushes on the oval window?",["Malleus","Incus","Stapes","Cochlea"],2,"The stapes, like a piston. (p.21)"],
+[1,"Hair cell stereocilia bend against the:",["Basilar membrane","Tectorial membrane","Eardrum","Oval window"],1,"The tectorial membrane. (p.22)"],
+[1,"Which is NOT one of the five basic tastes?",["Umami","Sour","Spicy","Bitter"],2,"Spiciness (capsaicin) is sensed by pain receptors. (p.23, 24)"],
+[1,"Which cranial nerves carry taste?",["Optic, olfactory, vagus","Facial, glossopharyngeal, vagus","Trigeminal, facial, hypoglossal","Vestibular, cochlear, vagus"],1,"Facial, glossopharyngeal and vagus. (p.23)"],
+[1,"Which sense skips the thalamus?",["Taste","Smell","Touch","Hearing"],1,"Smell goes directly to the olfactory cortex. (p.23)"],
+[1,"The only sensory neurons continually replaced through life are:",["Hair cells","Rods","Olfactory neurons","Taste nerve fibers"],2,"Olfactory receptor neurons. (p.22)"],
+[1,"Sharp, well-localized pain like a pinprick travels on:",["A-delta fibers","C fibers","A-beta fibers","Gamma fibers"],0,"Myelinated A-delta fibers. (p.25)"],
+[1,"Pain from a light touch on sunburned skin is called:",["Neuropathy","Allodynia","Agnosia","Akinesia"],1,"Allodynia, helped along by prostaglandins. (p.24)"],
+[1,"Which brainstem region triggers pain-dampening pathways and endorphins?",["Periaqueductal gray","Substantia nigra","Pons","Lateral geniculate"],0,"The periaqueductal gray. (p.25)"],
+// ch3
+[2,"A muscle that bends a joint is a:",["Extensor","Flexor","Antagonist always","Tendon"],1,"Flexors bend; extensors straighten. (p.27)"],
+[2,"A motor unit is:",["One muscle and all its nerves","One alpha motor neuron and the fibers it controls","A spindle plus a tendon organ","A flexor–extensor pair"],1,"The link between CNS and muscle. (p.27)"],
+[2,"Agonist and antagonist contracting together is called:",["Reciprocal inhibition","Co-contraction","Crossed extension","Potentiation"],1,"Co-contraction stabilizes a joint. (p.27)"],
+[2,"The knee jerk is which kind of reflex?",["Flexion withdrawal","Stretch (myotatic)","Crossed extension","Startle"],1,"A stretch reflex sensed by muscle spindles. (p.28)"],
+[2,"Relaxing the flexor during the knee jerk is done by:",["The motor cortex","Inhibitory interneurons in the spinal cord","The cerebellum","Golgi tendon organs"],1,"Reciprocal inhibition. (p.28)"],
+[2,"Stepping on a tack, your other leg stiffens. This is the:",["Stretch reflex","Crossed extension reflex","Myotatic reflex","Startle reflex"],1,"Keeps you balanced. (p.28)"],
+[2,"Which neurons keep muscle spindles taut?",["Alpha motor neurons","Gamma motor neurons","Pyramidal cells","Interneurons"],1,"Gamma motor neurons. (p.29)"],
+[2,"Muscle force or tension is sensed by:",["Muscle spindles","Golgi tendon organs","Nociceptors","Hair cells"],1,"Golgi tendon organs. (p.29)"],
+[2,"Rhythmic walking patterns come mainly from:",["Central pattern generators","The hippocampus","The occipital lobe","The amygdala"],0,"In spinal cord and brainstem. (p.30)"],
+[2,"Parkinson's involves loss of dopamine neurons in the:",["Cerebellum","Substantia nigra","Hippocampus","Pons"],1,"They signal to the basal ganglia. (p.31)"],
+[2,"Huntington's movements come from loss of:",["Inhibitory neurons in the basal ganglia","Cerebellar neurons","Spinal motor neurons","Dopamine in the retina"],0,"Random movements are no longer suppressed. (p.31)"],
+[2,"A common cause of acquired cerebellar degeneration is:",["Long-term alcohol abuse","Strabismus","Lack of sleep","Too much exercise"],0,"Causes unsteady gait and poor coordination. (p.31)"],
+// ch4
+[3,"H.M.'s surgery removed most of his:",["Hippocampi","Cerebellum","Corpus callosum","Frontal lobes"],0,"Parts of both medial temporal lobes. (p.32)"],
+[3,"Which ability did H.M. keep?",["Forming new episodic memories","Learning new motor skills","Remembering new people","Forming new facts"],1,"He got better at mirror tracing. (p.32)"],
+[3,"Knowing state capitals is which memory type?",["Episodic","Semantic","Procedural","Emotional"],1,"Semantic memory stores facts. (p.33)"],
+[3,"Working memory is coordinated mainly by the:",["Prefrontal cortex","Cerebellum","Occipital lobe","Medulla"],0,"The 'brain's executive'. (p.34)"],
+[3,"Grid cells are located in the:",["Hippocampus","Entorhinal cortex","Amygdala","Thalamus"],1,"Place cells are in the hippocampus. (p.35)"],
+[3,"The basal ganglia are called the brain's:",["Relay station","Habit center","Executive","Pacemaker"],1,"Key for procedural memory. (p.35)"],
+[3,"The first animal model for synaptic plasticity was:",["Prairie vole","Aplysia californica","Fruit fly","Rhesus macaque"],1,"A sea slug with few, large neurons. (p.35)"],
+[3,"NMDA receptors let in ___ and AMPA receptors let in ___.",["sodium; calcium","calcium; sodium","chloride; potassium","potassium; chloride"],1,"NMDA calcium, AMPA sodium. (p.35)"],
+[3,"LTD involves a smaller calcium rise that activates:",["Kinases","Phosphatases","Neurotrophins","CREB"],1,"LTP activates kinases. (p.35)"],
+[3,"Which is NOT one of Ekman's six basic emotions?",["Disgust","Surprise","Love","Sadness"],2,"Anger, fear, surprise, disgust, joy, sadness. (p.36)"],
+[3,"Classical conditioning depends on the:",["Amygdala","Insula","Cerebellum","VTA"],0,"It links a stimulus to reward or punishment. (p.37)"],
+[3,"Disgust is experienced through the:",["Insula","Hippocampus","Fusiform face area","Pons"],0,"The insula. (p.37)"],
+[3,"The mesolimbic reward pathway runs from the VTA to the:",["Nucleus accumbens","Cerebellum","Occipital lobe","Medulla"],0,"VTA in the midbrain. (p.37)"],
+[3,"A reward that is exactly as expected makes dopamine signalling:",["Rise","Fall","Stay the same","Stop permanently"],2,"Only surprises change dopamine. (p.37)"],
+// ch5
+[4,"Patient D.B.O. could name objects:",["By sight but not touch","By touch and sound but not sight","Only in writing","Not at all"],1,"Visual input no longer reached semantic areas. (p.38)"],
+[4,"Damage to the fusiform face area on both sides causes:",["Prosopagnosia","Broca's aphasia","Pure word deafness","Akinesia"],0,"Face blindness. (p.39)"],
+[4,"The visual word form area is in the:",["Fusiform gyrus","Motor cortex","Pons","Hippocampus"],0,"Consistent across languages. (p.39)"],
+[4,"Numbers and their meaning are represented mainly in the:",["Parietal cortex","Cerebellum","Insula","Amygdala"],0,"With input from occipitotemporal cortex. (p.40)"],
+[4,"Leborgne, Broca's 'Patient Tan', had damage in the:",["Left frontal lobe","Left temporal lobe","Occipital lobe","Cerebellum"],0,"Now called Broca's area. (p.40)"],
+[4,"Fluent speech full of wrong or made-up words points to:",["Broca's aphasia","Wernicke's aphasia","Prosopagnosia","Strabismus"],1,"Left temporal lobe damage. (p.41)"],
+[4,"Pure word deafness comes from damage to:",["Left frontal lobe only","Superior temporal lobes on both sides","The cerebellum","The occipital lobes"],1,"Patients can still read. (p.41)"],
+[4,"FOXP2 is highly expressed in which part of the basal ganglia?",["Substantia nigra","Dorsal striatum","Nucleus accumbens","Globus pallidus"],1,"Mutations disrupt signalling there. (p.41)"],
+[4,"Which is NOT a core skill of executive function?",["Inhibition","Working memory","Shifting","Transduction"],3,"Transduction is a sensory process. (p.42)"],
+[4,"Lucia's hand game mainly tests:",["Inhibition","Hearing","Colour vision","Motor learning"],0,"Plus working memory to hold the rule. (p.42)"],
+[4,"The card sorting task tests:",["Shifting","Long-term memory","Smell","Balance"],0,"PFC damage makes people stick to the first rule. (p.43)"],
+[4,"The lateral PFC usually finishes maturing in the:",["Early teens","Late teens","Late 20s","40s"],2,"Why teens struggle with impulse control. (p.43)"],
+[4,"The region behind the eyes key to reward and punishment decisions is the:",["Orbitofrontal cortex","Occipital cortex","Insula","Cerebellum"],0,"Also linked to addiction. (p.43)"],
+[4,"Mirror neurons were first found in:",["Human hippocampus","Macaque motor cortex","Songbird brains","Prairie voles"],1,"In the 1990s; their role is now disputed. (p.43)"]];
 
-const CH=[
-{t:"Brain basics",pg:"pages 4 to 17",facts:[
-"<b>Big numbers.</b> About 86 billion neurons, nearly 10,000 neuron types, and the brain runs on about 25 watts.",
-"<b>Cerebrum</b> is the largest part; its two hemispheres are joined mainly by the <b>corpus callosum</b>. The folded surface is the cerebral cortex.",
-"<b>Lobes.</b> Frontal: voluntary movement, speech, planning, personality. Parietal: skin senses and taste. Occipital: vision. Temporal: hearing, with the hippocampus (new memories) and amygdala (memory plus emotion) deep inside.",
-"<b>Limbic system</b> includes the hippocampus, amygdala, thalamus (sensory relay) and hypothalamus (hormones via the pituitary).",
-"<b>Hindbrain.</b> Cerebellum is second largest by volume yet holds over half the brain's neurons. Pons: breathing and posture. Medulla: swallowing, heart rate, breathing. Brainstem = midbrain + pons + medulla.",
-"<b>Brain waves.</b> Alpha 8 to 13 Hz (relaxed, eyes closed), beta 14 to 30 Hz (focused), theta 4 to 7 Hz, delta under 3.5 Hz (deep sleep).",
-"<b>Cells.</b> About 80% of neurons are excitatory, 20% inhibitory. Glia: astrocytes (ions, nutrients), microglia (immune cells), ependymal cells (make cerebrospinal fluid), oligodendrocytes (myelin). The glia to neuron ratio is closer to 1:1 than the old 10:1.",
-"<b>Signalling.</b> Resting potential about −70 mV. Calcium entering the axon terminal triggers vesicle release. Ionotropic receptors are fast, metabotropic slower. Glutamate is the main excitatory transmitter (AMPA fast, NMDA slow); GABA the main inhibitory one (chloride in, or potassium out).",
-"<b>Genes.</b> Every neuron has the same DNA; gene expression makes them differ. Tay-Sachs comes from mutations in beta-hexosaminidase A."],
-qs:[
-["Which structure is the largest bundle of fibers connecting the two hemispheres?",["Anterior commissure","Corpus callosum","Optic chiasm","Fornix"],1,"The corpus callosum is the largest; the smaller anterior commissure links the temporal lobes. (p.11)"],
-["Which part of the brain contains over half of all its neurons?",["Cerebral cortex","Thalamus","Cerebellum","Medulla"],2,"The cerebellum is only second largest by volume but holds over half the neurons. (p.11)"],
-["The brainstem is made up of:",["Thalamus, pons and medulla","Midbrain, pons and medulla","Cerebellum, pons and medulla","Hypothalamus, midbrain and pons"],1,"Midbrain, pons and medulla. (p.11)"],
-["A relaxed person with eyes closed mainly shows which brain waves?",["Alpha, 8 to 13 Hz","Beta, 14 to 30 Hz","Theta, 4 to 7 Hz","Delta, under 3.5 Hz"],0,"Alpha waves come mainly from parietal and occipital lobes when relaxed with eyes closed. (p.13)"],
-["Which glial cells wrap axons in myelin in the central nervous system?",["Astrocytes","Microglia","Ependymal cells","Oligodendrocytes"],3,"Oligodendrocytes make myelin; ependymal cells make cerebrospinal fluid. (p.15)"],
-["What ion enters the axon terminal and triggers neurotransmitter release?",["Sodium","Chloride","Calcium","Potassium"],2,"Calcium ions flow in and cause synaptic vesicles to fuse with the membrane. (p.15)"],
-["The brain's most common inhibitory neurotransmitter is:",["Glutamate","GABA","Dopamine","Acetylcholine"],1,"GABA; glutamate is the most common excitatory one. (p.16)"],
-["The separation between neurons (the synaptic cleft) was first verified in the:",["1890s, by staining","1920s, by EEG","1950s, by electron microscopy","1990s, by fMRI"],2,"Electron microscopy confirmed it in the 1950s. (p.15)"]]},
-{t:"Senses and perception",pg:"pages 18 to 25",facts:[
-"<b>Transduction</b> turns a stimulus (light, sound, molecules) into electrical signals.",
-"<b>Vision</b> uses about 30% of the cortex. About 125 million photoreceptors per eye; rods are about 95% of them and work in dim light. Three cone types (red, green, blue). The <b>fovea</b> has only red and green cones.",
-"Light passes through ganglion cells and interneurons before reaching the photoreceptors at the back. Ganglion cell axons form the optic nerve; where it leaves there is a <b>blind spot</b>.",
-"<b>Pathway:</b> optic nerve → optic chiasm → lateral geniculate nucleus of the thalamus → primary visual cortex (occipital). Ventral 'what' stream goes to the temporal lobe; dorsal 'where' stream to the parietal lobe.",
-"<b>Strabismus</b> (crossed eyes) must be treated young; after about age 8 the vision loss becomes permanent. Macular degeneration is a leading cause of blindness over 55.",
-"<b>Hearing:</b> eardrum → malleus, incus, stapes → oval window → cochlea. The basilar membrane responds to high pitches near the oval window and low pitches toward the center. Stereocilia on hair cells bend against the tectorial membrane. Lost hair cells do not regrow.",
-"<b>Taste:</b> 5,000 to 10,000 taste buds, each with 50 to 100 cells; five tastes including umami; no 'tongue map'. Signals travel by the facial, glossopharyngeal and vagus nerves to the gustatory cortex and insula.",
-"<b>Smell</b> is the only sense that skips the thalamus. About 1,000 receptor types let us identify about 20 times as many smells. Olfactory neurons are the only sensory neurons replaced throughout life.",
-"<b>Touch and pain:</b> A-beta fibers (thick, myelinated) are fast; A-delta give sharp pain; C fibers (unmyelinated) give slow, dull pain. Lips and fingertips have the lowest two-point threshold. The periaqueductal gray triggers endorphin release to dampen pain."],
-qs:[
-["About what share of photoreceptors in the human eye are rods?",["50%","75%","95%","30%"],2,"Rods are about 95%; cones handle detail and colour. (p.19)"],
-["Which cone types are found in the fovea?",["Red, green and blue","Only blue","Only red and green","Rods only"],2,"The fovea contains only red and green cones. (p.19)"],
-["Visual signals reach the primary visual cortex after relaying through the:",["Medial geniculate nucleus","Lateral geniculate nucleus","Superior colliculus","Hypothalamus"],1,"The lateral geniculate nucleus is part of the thalamus. (p.20)"],
-["The ventral 'what' stream of vision heads toward the:",["Parietal lobe","Frontal lobe","Temporal lobe","Cerebellum"],2,"Ventral = temporal (what); dorsal = parietal (where). (p.20)"],
-["Which ear bone pushes on the oval window?",["Malleus","Incus","Stapes","Cochlea"],2,"The stapes acts like a piston on the oval window. (p.21)"],
-["High-pitched sounds vibrate the basilar membrane most:",["Near the oval window","At the center of the cochlea","In the semicircular canals","Evenly along its length"],0,"High pitches near the oval window, low pitches toward the center. (p.22)"],
-["Which sense sends information to the cortex without passing through the thalamus?",["Taste","Smell","Touch","Hearing"],1,"Smell goes straight from the olfactory bulb to the olfactory cortex. (p.23)"],
-["Slow, dull, hard-to-pinpoint pain is carried by:",["A-beta fibers","A-delta fibers","C fibers","Motor neurons"],2,"Unmyelinated C fibers; A-delta fibers carry sharp pain. (p.25)"]]},
-{t:"Movement",pg:"pages 26 to 31",facts:[
-"<b>Flexors</b> bend a joint, <b>extensors</b> straighten it. Agonists drive a movement, antagonists oppose it; both contracting together is co-contraction.",
-"A <b>motor unit</b> is one alpha motor neuron plus all the muscle fibers it controls (a few to 100 or more). Motor neurons die in ALS.",
-"<b>Knee jerk</b> is a stretch (myotatic) reflex: muscle spindles sense stretch and excite alpha motor neurons, while inhibitory interneurons relax the flexor (reciprocal inhibition). No brain needed.",
-"<b>Flexion withdrawal</b> lifts a foot from a tack; the <b>crossed extension</b> reflex stiffens the other leg for balance.",
-"<b>Gamma motor neurons</b> keep spindles taut; <b>Golgi tendon organs</b> sense force or tension.",
-"<b>Central pattern generators</b> in the spinal cord and brainstem produce rhythms like walking.",
-"<b>Basal ganglia</b> run two pathways: one helps the wanted movement, one suppresses competing ones. Parkinson's: loss of dopamine neurons in the substantia nigra (tremor, rigidity, akinesia). Huntington's: loss of inhibitory basal ganglia neurons (jerky movements).",
-"<b>Cerebellum</b> times and smooths movement and drives motor learning. Long-term alcohol abuse is a common cause of cerebellar degeneration."],
-qs:[
-["A motor unit consists of:",["One muscle and all its nerves","One alpha motor neuron and the muscle fibers it controls","One muscle spindle and one tendon","A flexor and extensor pair"],1,"The motor unit is the link between the CNS and skeletal muscle. (p.27)"],
-["In the knee-jerk reflex, the stretch is detected by:",["Golgi tendon organs","Muscle spindles","Pain receptors","The motor cortex"],1,"Muscle spindles sense the extent and speed of stretch. (p.28)"],
-["Relaxing the flexor while the extensor contracts in a reflex is called:",["Co-contraction","Reciprocal inhibition","Crossed extension","Long-term depression"],1,"Inhibitory interneurons in the spinal cord inhibit the antagonist's motor neurons. (p.28)"],
-["Which receptors detect how much force or tension a muscle produces?",["Muscle spindles","Golgi tendon organs","Gamma motor neurons","Hair cells"],1,"Golgi tendon organs sit where muscle fibers join the tendon. (p.29)"],
-["Rhythmic walking patterns are generated mainly by:",["Central pattern generators","The hippocampus","The occipital lobe","Golgi tendon organs"],0,"Central pattern generators in spinal cord and brainstem circuits. (p.30)"],
-["Parkinson's disease involves degeneration of dopamine neurons in the:",["Cerebellum","Substantia nigra","Hippocampus","Pons"],1,"These neurons send dopamine to the basal ganglia. (p.31)"],
-["Huntington's chorea is linked to the loss of:",["Excitatory neurons in the cerebellum","Inhibitory neurons in the basal ganglia","Motor neurons in the spinal cord","Rods in the retina"],1,"Without them, random movements are no longer suppressed. (p.31)"]]},
-{t:"Learning, memory and emotions",pg:"pages 32 to 37",facts:[
-"<b>H.M.</b> (Henry Molaison) had most of both hippocampi removed to stop seizures. He could not form new conscious memories but could still learn motor skills such as mirror tracing. He died in 2008 aged 82.",
-"<b>Declarative</b> (explicit) memory: <b>semantic</b> (facts) and <b>episodic</b> (personal events). Working memory is short-term and uses the prefrontal cortex.",
-"<b>Place cells</b> in the hippocampus fire at familiar places; <b>grid cells</b> in the entorhinal cortex track coordinates.",
-"<b>Nondeclarative</b> (implicit, procedural) memory: basal ganglia ('habit center'), prefrontal cortex and cerebellum.",
-"<b>Synaptic plasticity.</b> <em>Aplysia</em> (sea slug) was the early model. NMDA receptors and CREB are key for long-term memory. <b>LTP</b> strengthens synapses (big calcium rise → kinases); <b>LTD</b> weakens them (smaller rise → phosphatases). NMDA lets in calcium, AMPA lets in sodium.",
-"<b>Emotion.</b> Ekman's six basic emotions: anger, fear, surprise, disgust, joy, sadness. Amygdala: fear and classical conditioning. Insula: disgust. Periaqueductal gray in the midbrain.",
-"<b>Reward.</b> The mesolimbic pathway runs from the ventral tegmental area (VTA) to the nucleus accumbens. Dopamine tracks the gap between expected and actual reward. The lateral habenula encodes punishment. Oxytocin studies use prairie voles."],
-qs:[
-["What part of H.M.'s brain was removed?",["Most of both hippocampi in the medial temporal lobes","The corpus callosum","The left frontal lobe","The cerebellum"],0,"He lost the ability to form new conscious memories. (p.32)"],
-["Which ability did H.M. keep?",["Forming new episodic memories","Learning new motor skills","Remembering people he met minutes before","Forming new semantic memories"],1,"He improved at mirror tracing without recalling practicing. (p.32)"],
-["Remembering your last birthday party is an example of:",["Semantic memory","Procedural memory","Episodic memory","Working memory"],2,"Episodic memories are personal experiences. (p.33)"],
-["Grid cells are found in the:",["Hippocampus","Entorhinal cortex","Cerebellum","Amygdala"],1,"Place cells are in the hippocampus; grid cells in the nearby entorhinal cortex. (p.35)"],
-["Which animal was an early model for studying synaptic plasticity?",["Prairie vole","Sea slug Aplysia californica","Fruit fly","Zebrafish"],1,"Aplysia has few, large nerve cells. (p.35)"],
-["In LTP, the large rise in calcium mainly activates:",["Phosphatases","Kinases","Lipases","Ion pumps only"],1,"Kinases for LTP; phosphatases for LTD. (p.35)"],
-["The mesolimbic 'reward pathway' connects the VTA to the:",["Nucleus accumbens","Cerebellum","Occipital lobe","Pons"],0,"VTA in the midbrain to the nucleus accumbens. (p.37)"],
-["The brain region most linked to disgust is the:",["Insula","Hippocampus","Cerebellum","Fusiform face area"],0,"Through the insula we experience disgust. (p.37)"]]},
-{t:"Thinking, planning and language",pg:"pages 38 to 43",facts:[
-"<b>Concept cells</b> in the temporal lobe fire for one person or idea and link into assemblies (needle, thread, sewing).",
-"<b>Agnosia</b> is a failure to recognize. Patient D.B.O. could not name objects by sight but could by touch or sound. Damage to the <b>fusiform face area</b> causes prosopagnosia (face blindness); the parahippocampal place area responds to scenes.",
-"The <b>visual word form area</b> in the fusiform gyrus recognizes written words; numbers are represented in the parietal cortex.",
-"<b>Broca's area</b> (left frontal lobe), found through Leborgne, 'Patient Tan': non-fluent aphasia, comprehension mostly intact.",
-"<b>Wernicke's area</b> (left temporal lobe), found through patient S.A.: fluent aphasia, speech flows but makes little sense.",
-"<b>Pure word deafness</b>: damage to the superior temporal lobes on both sides; sounds are heard but words have no meaning, yet reading is fine.",
-"<b>FOXP2</b> switches other genes on and off; mutations disrupt speech movements and birdsong learning. It is highly expressed in the dorsal striatum.",
-"<b>Executive function</b> (prefrontal cortex) = inhibition + working memory + shifting. Lucia's hand game is hard at 3 and easier at 4. Card sorting tests shifting.",
-"The <b>lateral PFC</b> overrides emotional impulses and matures in the late 20s. The <b>orbitofrontal cortex</b> handles reward and punishment decisions. The <b>temporoparietal junction</b> focuses on others' minds. Mirror neurons were found in macaque motor cortex in the 1990s; their role is debated."],
-qs:[
-["Bilateral damage to the fusiform face area causes:",["Prosopagnosia","Broca's aphasia","Pure word deafness","Akinesia"],0,"Face blindness. (p.39)"],
-["Broca's patient Leborgne could say only one syllable:",["'Go'","'Tan'","'Yes'","'Ma'"],1,"He became known as Patient Tan. (p.40)"],
-["Fluent speech that makes little sense suggests damage to:",["Broca's area","Wernicke's area in the left temporal lobe","The cerebellum","The occipital lobe"],1,"Wernicke's (fluent) aphasia. (p.41)"],
-["A person with pure word deafness can still:",["Understand heard speech","Read written language","Not hear any sounds","Not detect a speaker's emotion"],1,"Visual input bypasses the damaged auditory comprehension area. (p.41)"],
-["The gene FOXP2 is linked to:",["Colour vision","Speech and language","Smell","Circadian rhythms"],1,"Mutations impair the mouth and jaw movements of speech. (p.41)"],
-["The three core skills of executive function are:",["Attention, memory, language","Inhibition, working memory, shifting","Perception, action, emotion","Planning, reading, counting"],1,"These underpin decision-making. (p.42)"],
-["Written letters and words are recognized by the:",["Visual word form area in the fusiform gyrus","Primary auditory cortex","Motor cortex","Pons"],0,"Remarkably consistent across languages. (p.39)"],
-["Which region focuses on others' mental states rather than the self?",["Temporoparietal junction","Cerebellum","Primary visual cortex","Medulla"],0,"The TPJ. (p.43)"]]}];
+const F=[
+[0,"Corpus callosum","Largest fiber bundle joining the two cerebral hemispheres"],
+[0,"Cerebellum","Second-largest part by volume, over half the neurons; coordination and motor learning"],
+[0,"Brainstem","Midbrain + pons + medulla"],
+[0,"Pons","Hindbrain region for breathing and posture"],
+[0,"Medulla","Swallowing, heart rate, breathing; connects brain to spinal cord"],
+[0,"Thalamus","Integrates and relays sensory information"],
+[0,"Hypothalamus","Sends hormonal signals via the pituitary gland"],
+[0,"Limbic system","Hippocampus, amygdala, thalamus, hypothalamus; emotion and motivation"],
+[0,"Alpha waves","8–13 Hz; relaxed, eyes closed; parietal and occipital"],
+[0,"Beta waves","14–30 Hz; concentrating; frontal and parietal"],
+[0,"Theta waves","4–7 Hz; sleep"],
+[0,"Delta waves","Under 3.5 Hz; deep sleep"],
+[0,"Pyramidal cell","Most common excitatory cortical neuron"],
+[0,"Astrocytes","Regulate ions, feed neurons, clear excess transmitter"],
+[0,"Microglia","Brain immune cells, phagocytes"],
+[0,"Ependymal cells","Make cerebrospinal fluid"],
+[0,"Oligodendrocytes","Make myelin in the CNS"],
+[0,"Resting potential","About −70 mV"],
+[0,"Ionotropic receptor","Transmitter binds the channel directly; fast"],
+[0,"Metabotropic receptor","Receptor linked to a separate channel by a cascade; slower"],
+[0,"Glutamate","Main excitatory transmitter; AMPA and NMDA receptors"],
+[0,"GABA","Main inhibitory transmitter; chloride in or potassium out"],
+[0,"Reuptake","Axon terminal reabsorbs transmitter after release"],
+[0,"Tay-Sachs","Beta-hexosaminidase A mutation; fats poison neurons"],
+[1,"Transduction","Turning a stimulus's energy into electrical signals"],
+[1,"Rods","95% of photoreceptors; dim light"],
+[1,"Fovea","Densest cones, only red and green; sharpest vision"],
+[1,"Macula","Area around the fovea; degeneration is a top cause of blindness over 55"],
+[1,"Optic chiasm","Where optic nerve fibers partly cross"],
+[1,"Lateral geniculate nucleus","Thalamic relay for vision"],
+[1,"Ventral stream","'What' pathway to the temporal lobe"],
+[1,"Dorsal stream","'Where' pathway to the parietal lobe"],
+[1,"Strabismus","Crossed eyes; permanent loss if untreated past about age 8"],
+[1,"Ossicles","Malleus (hammer), incus (anvil), stapes (stirrup)"],
+[1,"Basilar membrane","Tuned by place: high pitch near oval window"],
+[1,"Tectorial membrane","Stereocilia bend against it"],
+[1,"Umami","Savory, one of five basic tastes"],
+[1,"Olfactory pathway","Only sense that bypasses the thalamus"],
+[1,"Two-point discrimination","Smallest gap felt as two touches; best on fingers and lips"],
+[1,"C fibers","Thin, unmyelinated; slow dull pain and itch"],
+[1,"Nociceptors","Pain-sensing fibers for strong stimuli"],
+[1,"Allodynia","Soft touch feels painful"],
+[1,"Periaqueductal gray","Triggers descending pain control and endorphins"],
+[2,"Motor unit","One alpha motor neuron and its muscle fibers"],
+[2,"Co-contraction","Agonist and antagonist contract together"],
+[2,"Muscle spindle","Senses muscle stretch"],
+[2,"Golgi tendon organ","Senses muscle force or tension"],
+[2,"Gamma motor neurons","Keep spindles taut"],
+[2,"Reciprocal inhibition","Opposing muscle relaxed by spinal interneurons"],
+[2,"Crossed extension","Opposite leg extends during withdrawal"],
+[2,"Central pattern generators","Spinal and brainstem circuits for rhythmic movement"],
+[2,"Substantia nigra","Dopamine neurons lost in Parkinson's"],
+[2,"Akinesia","Inability to move"],
+[3,"H.M.","Henry Molaison; hippocampi removed; no new conscious memories"],
+[3,"Episodic memory","Personal experiences"],
+[3,"Semantic memory","Facts and concepts"],
+[3,"Place cells","Hippocampal cells for familiar locations"],
+[3,"Grid cells","Entorhinal cortex; coordinates in space"],
+[3,"Aplysia californica","Sea slug model for synaptic plasticity"],
+[3,"CREB","Switches on genes for long-term memory"],
+[3,"LTP","Long-lasting synaptic strengthening; kinases"],
+[3,"LTD","Synaptic weakening; phosphatases"],
+[3,"Insula","Disgust and feelings about body states"],
+[3,"Mesolimbic pathway","VTA to nucleus accumbens; reward"],
+[3,"Lateral habenula","Encodes punishment by inhibiting dopamine"],
+[3,"Ekman's six emotions","Anger, fear, surprise, disgust, joy, sadness"],
+[4,"Concept cells","Temporal-lobe cells for a specific person or idea"],
+[4,"Agnosia","Inability to recognize, from brain damage"],
+[4,"Prosopagnosia","Face blindness; fusiform face area damage"],
+[4,"Visual word form area","Fusiform gyrus; recognizes written words"],
+[4,"Broca's aphasia","Non-fluent; left frontal lobe; Patient Tan"],
+[4,"Wernicke's aphasia","Fluent but meaningless; left temporal lobe; patient S.A."],
+[4,"Pure word deafness","Bilateral superior temporal damage; can read, can't understand speech"],
+[4,"FOXP2","Gene switch for speech; dorsal striatum; songbirds"],
+[4,"Executive function","Inhibition, working memory, shifting"],
+[4,"Orbitofrontal cortex","Reward and punishment decisions"],
+[4,"Temporoparietal junction","Thinking about others' minds"],
+[4,"Mirror neurons","Fire when doing and watching an action; role disputed"]];
 
 const $=id=>document.getElementById(id);
-$("mapgrid").innerHTML=MAP.map((m,i)=>`<div class="${m[3]?'on':''}"><b><i>${i+1}</i>${m[0]} <span class="pg">p.${m[1]}</span></b><span>${m[2]}</span></div>`).join('');
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S={a:{},qf:"all",ff:"all",fi:0,order:null,flip:false};
 
-$("chapters").innerHTML=CH.map((c,ci)=>`<section class="band ch" id="ch${ci+1}"><div class="wrap">
-<h2>${ci+1}. ${c.t} <span class="pg">${c.pg}</span></h2>
-<div class="cols"><div><h3>Key facts</h3><ul class="facts">${c.facts.map(f=>`<li>${f}</li>`).join('')}</ul></div>
-<div><h3>Practice questions</h3>${c.qs.map((q,qi)=>`<div class="q" data-k="${ci}-${qi}"><p>${q[0]}</p>${q[1].map((o,oi)=>`<button type="button" id="b${ci}-${qi}-${oi}" data-o="${oi}">${o}</button>`).join('')}<div class="why" hidden></div></div>`).join('')}</div></div>
-</div></section>`).join('');
-
-let st={};
-const total=CH.reduce((n,c)=>n+c.qs.length,0);
-function paint(){
-  document.querySelectorAll('.q').forEach(el=>{
-    const k=el.dataset.k,[ci,qi]=k.split('-').map(Number),q=CH[ci].qs[qi],pick=st[k],bs=el.querySelectorAll('button'),why=el.querySelector('.why');
-    bs.forEach((b,oi)=>{b.className='';b.disabled=pick!==undefined;if(pick!==undefined){if(oi===q[2])b.className='ok';else if(oi===pick)b.className='no';}});
-    why.hidden=pick===undefined;why.textContent=pick===undefined?'':(pick===q[2]?'Correct. ':'Not quite. ')+q[3];
-  });
-  const keys=Object.keys(st),right=keys.filter(k=>{const[ci,qi]=k.split('-').map(Number);return st[k]===CH[ci].qs[qi][2]}).length;
-  $("sc").textContent=`${keys.length} of ${total} answered, ${right} correct`;
+function drawQ(){
+  const f=S.qf;
+  $("qlist").innerHTML=Q.map((q,i)=>{
+    const pick=S.a[i],show=f==="all"||(f==="wrong"?pick!==undefined&&pick!==q[3]:+f===q[0]);
+    if(!show)return"";
+    const opts=q[2].map((o,oi)=>{let c="";if(pick!==undefined){if(oi===q[3])c="ok";else if(oi===pick)c="no";}return`<button type="button" id="q${i}o${oi}" data-q="${i}" data-o="${oi}" class="${c}" ${pick!==undefined?"disabled":""}>${esc(o)}</button>`}).join("");
+    const why=pick===undefined?"":`<div class="why">${pick===q[3]?"Correct. ":"Not quite. "}${esc(q[4])}</div>`;
+    return`<div class="q"><p><span class="pg">Ch ${q[0]+1}</span> ${esc(q[1])}</p>${opts}${why}</div>`}).join("")||`<p>No questions here yet. Answer some first.</p>`;
+  const k=Object.keys(S.a),r=k.filter(i=>S.a[i]===Q[i][3]).length;
+  $("sc").textContent=`${k.length} of ${Q.length} answered, ${r} correct`;
 }
-document.addEventListener('click',e=>{
-  const b=e.target.closest('.q button');if(!b||b.disabled)return;
-  st[b.closest('.q').dataset.k]=+b.dataset.o;paint();
-});
-$("reset").addEventListener('click',()=>{st={};paint();});
-const start=d=>{st=(d&&d.st)||{};paint();};
-window.claude?.hot?.snapshot(()=>({st}));
+function deck(){const d=F.map((c,i)=>i).filter(i=>S.ff==="all"||F[i][0]===+S.ff);if(S.order){const o=S.order.filter(i=>d.includes(i));if(o.length===d.length)return o;}return d;}
+function drawF(){
+  const d=deck();if(S.fi>=d.length)S.fi=0;const c=F[d[S.fi]];
+  $("card").innerHTML=S.flip?`<span class="back">${esc(c[2])}</span><small>${esc(c[1])}</small>`:`<span class="front">${esc(c[1])}</span><small>Chapter ${c[0]+1} · tap to flip</small>`;
+  $("fpos").textContent=`${S.fi+1} of ${d.length}`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("#qlist button");if(!b||b.disabled)return;S.a[b.dataset.q]=+b.dataset.o;drawQ();});
+$("qf").addEventListener("change",e=>{S.qf=e.target.value;drawQ();});
+$("ff").addEventListener("change",e=>{S.ff=e.target.value;S.fi=0;S.flip=false;drawF();});
+$("card").addEventListener("click",()=>{S.flip=!S.flip;drawF();});
+const mv=n=>{const l=deck().length;S.fi=(S.fi+n+l)%l;S.flip=false;drawF();};
+$("fnext").addEventListener("click",()=>mv(1));$("fprev").addEventListener("click",()=>mv(-1));
+$("fshuf").addEventListener("click",()=>{const o=F.map((c,i)=>i);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}S.order=o;S.fi=0;S.flip=false;drawF();});
+document.addEventListener("keydown",e=>{if(/SELECT|INPUT|TEXTAREA/.test(document.activeElement?.tagName||""))return;const r=$("flash").getBoundingClientRect();if(r.top>innerHeight||r.bottom<0)return;if(e.key==="ArrowRight")mv(1);if(e.key==="ArrowLeft")mv(-1);});
+$("reset").addEventListener("click",()=>{S.a={};drawQ();});
+let LS=null;try{LS=localStorage}catch(x){}
+const persist=()=>{try{LS&&LS.setItem("bf-guide",JSON.stringify({a:S.a}))}catch(x){}};
+new MutationObserver(persist).observe($("sc"),{childList:true,characterData:true,subtree:true});
+const start=d=>{
+  let saved={};try{saved=JSON.parse(LS&&LS.getItem("bf-guide")||"{}")}catch(x){}
+  Object.assign(S,{a:saved.a||{}},d&&d.S?d.S:{});
+  $("qf").value=S.qf;$("ff").value=S.ff;drawQ();drawF();
+};
+window.claude?.hot?.snapshot?.(()=>({S}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
-addEventListener("claude:export",e=>{const rows=[];CH.forEach((c,ci)=>c.qs.forEach((q,qi)=>rows.push({Chapter:c.t,Question:q[0],Answer:q[1][q[2]],Why:q[3]})));e.detail.setRows("#chapters",rows)});
+addEventListener("claude:export",e=>{e.detail.setRows("#qlist",Q.map(q=>({Chapter:q[0]+1,Question:q[1],Answer:q[2][q[3]],Why:q[4]})));});
 }
 </script>
 </body>
